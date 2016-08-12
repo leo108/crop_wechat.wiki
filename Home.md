@@ -16,7 +16,7 @@ $config->addAgent('test', 1, 'token', 'aesKey');
 //创建接口操作对象
 $wx = new CorpWeChat($config);
 ```
-CorpWeChat类的构造函数支持3个参数，第一个参数是Config对象，必须传入；第二个参数是psr-6的CacheItemPoolInterface对象，作用是缓存access token，如果不传此参数，则每次不同的页面请求都会重新申请access token；第3个参数是psr-3的LoggerInterface对象，用来记录一些调试信息和报错信息，不传则不会记录。
+`CorpWeChat`类的构造函数支持3个参数，第一个参数是`Config`对象，必须传入；第二个参数是psr-6的`CacheItemPoolInterface`对象，作用是缓存access token，如果不传此参数，则每次不同的页面请求都会重新申请access token；第3个参数是psr-3的`LoggerInterface`对象，用来记录一些调试信息和报错信息，不传则不会记录。
 
 ## 接口列表
 * [回调模式](/leo108/crop_wechat/wiki/%E5%9B%9E%E8%B0%83%E6%A8%A1%E5%BC%8F)
