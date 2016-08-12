@@ -20,7 +20,7 @@ CorpWeChat类的构造函数支持3个参数，第一个参数是Config对象，
 
 ## 接口列表
 * [回调模式](/leo108/crop_wechat/wiki/%E5%9B%9E%E8%B0%83%E6%A8%A1%E5%BC%8F)
-* 身份验证/授权
+* [身份验证/授权](/leo108/crop_wechat/wiki/%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81&%E6%8E%88%E6%9D%83)
 * 通讯录-用户管理
 * 通讯录-部门管理
 * 通讯录-标签管理
